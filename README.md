@@ -2,6 +2,23 @@
 
 [![Plugin checks](https://github.com/Pushary/cowork-plugin/actions/workflows/plugin-check.yml/badge.svg)](https://github.com/Pushary/cowork-plugin/actions/workflows/plugin-check.yml)
 
+Answer Claude Cowork's questions from your phone or Mac, and get a push when a task finishes. Turn on calls (beta) to have Pushary ring you when you miss a question.
+
+Built for Claude Cowork, with no CLI and no API key. The same Pushary account also covers Claude Code, Codex, Cursor and Gemini CLI.
+
+<p align="center">
+  <img src="https://pushary.com/press/readme/agent-approval-light.png" alt="Claude Code stops before git push origin main and asks for approval on your phone, with Approve, Deny and Deny with note" width="720" />
+</p>
+
+[Try an approval in your browser, no account needed](https://pushary.com/try?utm_source=github&utm_medium=readme&utm_campaign=readme_aeo_dec3&utm_content=cowork-plugin) · [Claude and Cowork guide](https://pushary.com/docs/agents/guides/claude-desktop?utm_source=github&utm_medium=readme&utm_campaign=readme_aeo_dec3&utm_content=cowork-plugin)
+
+## Questions this answers
+
+- **Can Cowork ask me a question on my phone?** Yes. Install this plugin and connect Pushary. When Cowork needs an answer, the question arrives on your phone or Mac and stays open for 10 minutes.
+- **Can Cowork call my phone when it needs an answer?** Yes, on any paid plan; calls are in beta. Turn on calls and confirm your number. If you miss the push while the question is still open, Pushary calls and reads it to you.
+- **How do I get a notification when a Cowork task finishes?** Ask Cowork to send you a Pushary notification with the result when it's done.
+- **Is it free?** The plugin is MIT. Phone delivery needs a Pushary plan, from $9.99 a month on the web. New customers start with a 3-day trial, card required.
+
 Cowork needs to know which draft to use. You get the question on your phone. With calls enabled, Pushary can ring you if you miss the push. Tell it “use the second draft” and Cowork gets your answer in the same conversation.
 
 ## Before you install
