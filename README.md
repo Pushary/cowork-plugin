@@ -52,7 +52,7 @@ Missed the push? Pushary can call you, by default after 1 minute, and read the r
 
 In Cowork, open **Customize > Plugins > Add > Add marketplace**, add `https://github.com/Pushary/cowork-plugin`, and install **Pushary for Cowork**.
 
-Connect Pushary from the plugin's **Connectors** tab and enable it in the conversation. You can also add standing instructions in **Settings > Cowork**.
+Connect Pushary from the plugin's **Connectors** tab and enable it in the conversation. You can also add standing instructions in **Settings > Your Claude > Instructions** (**Settings > Cowork > Global instructions** in older Claude apps).
 
 Existing installs keep the plugin name `pushary`, marketplace name `pushary-claude`, and skill identifier `pushary-cowork`.
 

@@ -18,7 +18,7 @@ In the Cowork conversation, enable Pushary under **Customize > Connectors**. Cow
 
 ## 3. Guide proactive use
 
-Use the bundled skill. You can also add standing instructions in **Settings > Cowork** to ask for missing decisions and send task updates while you are away. Cowork does not rely on a repository’s CLAUDE.md or AGENTS.md for this connector setup.
+Use the bundled skill. You can also add standing instructions in **Settings > Your Claude > Instructions** (**Settings > Cowork > Global instructions** in older Claude apps) to ask for missing decisions and send task updates while you are away. Cowork does not rely on a repository’s CLAUDE.md or AGENTS.md for this connector setup.
 
 ## 4. Verify both directions
 
