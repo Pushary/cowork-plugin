@@ -9,7 +9,7 @@
     {
       "name": "pushary",
       "source": "./",
-      "description": "Get Cowork task updates and answer its questions from your phone or Mac through the Pushary connector."
+      "description": "Get Cowork task updates and answer its questions from your phone or Mac through the Pushary connector. Miss the push and Pushary can call you."
     }
   ]
 }
