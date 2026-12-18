@@ -32,4 +32,4 @@ The shared skill is generated from one source. Report a skill change in your pub
 
 ## Security
 
-Report vulnerabilities privately to **aadil@pushary.com**, or follow the [organization security policy](https://github.com/Pushary/.github/blob/main/SECURITY.md). Do not open a public issue with an exploit or credentials.
+Report vulnerabilities privately to **security@pushary.com**, or follow the [organization security policy](https://github.com/Pushary/.github/blob/main/SECURITY.md). Do not open a public issue with an exploit or credentials.
