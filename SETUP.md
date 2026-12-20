@@ -22,6 +22,8 @@ Use the bundled skill. You can also add standing instructions in **Settings > Yo
 
 ## 4. Verify both directions
 
+For this test, ask Claude to set `wait` to `false` on the single question. Have it save the returned `correlationId`, follow any handoff first and call `wait_for_answer` with that ID while pending. Leave the first poll unanswered, then reply during the next one. Confirm Claude reports your actual answer without sending another push. If Claude ends the turn, reopen that same chat and say “check my Pushary answer.” A manual recovery verifies retrieval only. A no, a simulated answer or a reply on another device cannot establish phone delivery.
+
 Ask Cowork to use Pushary `ask_user` with type `confirm` for a harmless setup question. Use agentName `Claude Cowork - Setup check`. Answer from Pushary and verify Cowork reports the answer it received. Test the notch and phone separately, including phone delivery while away from your Mac.
 
 If nothing arrives, check the signed-in account, task-level connector enablement, tool permission, and Pushary delivery mode. CLI `doctor` checks your local CLI installation, not this account-level connector. Remove a connector from Cowork to disconnect it; CLI clean does not remove account connectors.
