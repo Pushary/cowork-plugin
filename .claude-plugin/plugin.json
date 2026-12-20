@@ -1,7 +1,7 @@
 {
   "name": "pushary",
   "displayName": "Pushary for Cowork",
-  "version": "0.2.8",
+  "version": "0.2.9",
   "description": "Get Cowork task updates and answer its questions from your phone or Mac through the Pushary connector. Miss the push and Pushary can call you.",
   "author": {
     "name": "Pushary",
