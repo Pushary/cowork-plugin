@@ -15,7 +15,7 @@ Built for Claude Cowork, with no CLI and no API key. The same Pushary account al
 ## Questions this answers
 
 - **Can Cowork ask me a question on my phone?** Yes. Install this plugin and connect Pushary. When Cowork needs an answer, the question arrives on your phone or Mac and stays open for 10 minutes.
-- **Can Cowork call my phone when it needs an answer?** Yes, on any paid plan. Turn on calls and confirm your number. If you miss the push while the question is still open, Pushary calls and reads it to you.
+- **Can Cowork call my phone when it needs an answer?** Yes, on Agent, Agent Pro and Team. Turn on calls and confirm your number. If you miss the push while the question is still open, Pushary calls and reads it to you.
 - **How do I get a notification when a Cowork task finishes?** Ask Cowork to send you a Pushary notification with the result when it's done.
 - **Is it free?** The plugin is MIT. Phone delivery needs a Pushary plan, from $9.99 a month on the web. New customers start with a 3-day trial, card required.
 
@@ -43,8 +43,8 @@ Each plan starts with a 3-day trial for new customers. During the trial, Agent, 
 | Plan | Price | What you get |
 | --- | --- | --- |
 | [Agent](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) | $9.99 a month | One person and every AI agent they run. Approve, deny or answer from your phone or Mac. 10 call minutes a month. |
-| [Agent Pro](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) | $19.99 a month | Everything in Agent, plus unlimited notifications, budgets and priority support. 20 call minutes a month. |
-| [Team](https://pushary.com/teams?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) | $59 a month for 5 people, $12 for each extra person | Each person gets their own agent’s questions. On supported hooks, route a step such as a production deploy to the teammate who approves it. See who answered in the shared record. Includes export and 60 shared call minutes a month. |
+| [Agent Pro](https://pushary.com/pricing?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) | $19.99 a month | Everything in Agent, plus unlimited notifications, budgets, CSV or JSON export and priority support. 20 call minutes a month. |
+| [Team](https://pushary.com/teams?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) | $59 a month for 5 people, $12 for each extra person | Each person gets their own agent’s questions. On supported hooks, route a step such as a production deploy to the teammate who approves it. See who answered in the shared record. Includes everything in Agent Pro and 60 shared call minutes a month. |
 
 Missed the push? Pushary can call you, by default after 1 minute, and read the request. You approve it, say no or tell the agent what to do. Calls need a confirmed phone number and work in English, German, French and Dutch. [Phone calls](https://pushary.com/calls?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) · [Calls for Cowork](https://pushary.com/claude-cowork-phone-call?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme) · [How calls work](https://pushary.com/docs/agents/phone-calls?utm_source=github&utm_medium=oss-adapter&utm_campaign=cowork-plugin&utm_content=readme)
 
